@@ -6,7 +6,6 @@ body{
     background:#071028;
     font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
     overflow:hidden;
-    margin: 0;
 }
 
 .wrapper{
@@ -121,6 +120,24 @@ body{
 
     }
 
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+h2{
+    color: #5572c2d3;
+    font-size: 30px;
+}
+
+ul{
+    color: #5572c2d3;
+}
+
+p{
+    color: #5572c2d3;
 }
 
 
